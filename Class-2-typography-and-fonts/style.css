@@ -1,0 +1,62 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap'); */
+/* above one is import way */
+@font-face {
+    font-family: 'BebasNeue';
+    src: url('./BebasNeue-Regular.ttf');
+}
+
+/* p{
+    font-weight: bold;
+} */
+.bold {
+    font-weight: bold;
+    font-size: 60px;
+    text-transform: uppercase;
+}
+
+.italic {
+    font-style: italic;
+    text-transform: capitalize;
+    font-size: 80px;
+}
+
+.underlined {
+    text-decoration: underline dotted;
+    font-size: 50px;
+    text-align: end;
+}
+
+.lineheight {
+    line-height: 50px;
+
+}
+
+.center {
+    text-align: center;
+}
+
+.textshadow {
+    color: blue;
+    background-color: lightgreen;
+    text-shadow: 3px 3px 5px red;
+}
+
+a:link {
+    color: orange;
+    text-decoration: none;
+
+}
+a:visited { 
+    color: green;
+}
+a:hover { 
+    color: red;
+}
+
+.googlefont {
+    font-family: "Asimovian", sans-serif;
+    /* above font is linked with import method */
+    font-family: "Libertinus Keyboard", system-ui;
+    /*  above font linked with link method */
+
+}
