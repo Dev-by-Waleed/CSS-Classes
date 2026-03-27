@@ -1,0 +1,34 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* above one selects all */
+
+/* body{
+    margin: 0px;
+} */
+/* above one selects whole body */
+h1 {
+    border: 2px solid red;
+    padding: 10px;
+    background-color: blue;
+    margin: 0px;
+}
+
+b {
+    border: 2px solid red;
+}
+
+.box {
+    display: inline-block;
+    color: red;
+    border: 2px;
+    padding: 10px;
+    margin: 10px;
+    height: 200px;
+    width: 200px;
+    box-sizing: border-box;
+    /* border sizing used to calculate and make the whole content involving content, padding and border
+    border and content into a specfic size as mentioned in width and height */
+}
